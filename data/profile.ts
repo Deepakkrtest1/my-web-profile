@@ -1,4 +1,5 @@
 export const profile = {
+  
   name: "Deepak Kumar",
   initials: "DK",
   location: "Sitamarhi, Bihar, India",
@@ -25,6 +26,8 @@ export const profile = {
     "Python",
     "JavaScript",
     "GitHub Pages",
+    "Jenkins",
+    "Cursor",
   ],
   about: [
     "I am a recent Information Technology graduate from Haldia Institute of Technology with a strong interest in software development and web technologies.",
