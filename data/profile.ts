@@ -33,7 +33,7 @@ export const profile = {
   ],
   stats: [
     { label: "Academic Years", value: "4+" },
-    { label: "Core Projects", value: "2" },
+    { label: "Core Projects", value: "3" },
     { label: "Internship", value: "1" },
     { label: "CGPA", value: "8.03" },
   ],
@@ -66,6 +66,7 @@ export const profile = {
         "Designed a user-friendly interface with responsive layouts and clear visual hierarchy.",
         "Improved usability by dynamically updating weather information and handling API-related debugging.",
       ],
+      githubLink: "https://github.com/Deepakkrtest1/Weather-App",
     },
     {
       title: "ATM Simulator System",
@@ -77,6 +78,19 @@ export const profile = {
         "Added ATM operations including deposit, withdrawal, balance enquiry, mini statement, fast cash, and PIN change.",
         "Connected Java UI components with a MySQL backend to manage user and transaction data.",
       ],
+      githubLink: "https://github.com/Deepakkrtest1/ATM-Simulator-Application",
+    },
+    {
+      title: "Training and Placement Management System",
+      stack: ["JavaScript", "Node.js", "Express", "MySQL"],
+      summary:
+        "Built a web-based system to manage college placement activities for students, training and placement officers, and recruiting companies.",
+      bullets: [
+        "Implemented role-based access for TPO, Student, and Company users with tailored workflows.",
+        "Developed a job posting and application system to streamline placement opportunities and submissions.",
+        "Added student data management and placement tracking to monitor recruitment progress end to end.",
+      ],
+      githubLink: "https://github.com/Deepakkrtest1/Training-and-Placement-Management-System",
     },
   ],
   experience: [

@@ -12,7 +12,7 @@ export function Projects() {
 
         <div className="grid-2">
           {profile.projects.map((project) => (
-            <article className="panel card" key={project.title}>
+            <article className="panel card project-card" key={project.title}>
               <h3>{project.title}</h3>
               <p className="muted" style={{ lineHeight: 1.8 }}>
                 {project.summary}
@@ -29,6 +29,16 @@ export function Projects() {
                   <li key={bullet}>{bullet}</li>
                 ))}
               </ul>
+              <div className="project-actions">
+                <a
+                  className="project-link"
+                  href={project.githubLink}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  View GitHub Repository
+                </a>
+              </div>
             </article>
           ))}
         </div>
